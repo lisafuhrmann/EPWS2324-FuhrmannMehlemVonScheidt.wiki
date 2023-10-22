@@ -1,0 +1,5 @@
+## Welcome to the EPWS2324-FuhrmannMehlemVonScheidt wiki!
+
+Dies ist ein Projekt im Rahmen des Moduls "Entwicklungsprojekt" an der TH Köln im Wintersemester 23/24.
+
+"Ziel dieser Veranstaltung ist es, Konzepte, Methoden und Techniken aus Medieninformatik-spezifischen Modulen übergreifend anzuwenden und in einem funktionalen Prototyp für einen oder mehrere prioritäre Stakeholder als professionelle Lösung für ein spezifisches Nutzungsproblem zu realisieren. Dazu wird auf Basis einer selbstständig erarbeiteten Vision ein digitales System konzipiert und prototypisch entwickelt. Modelle und Programmcode werden in Teams kollaborativ erarbeitet sowie kritisch und fachlich reflektiert. Je nach Problemstellung und gewähltem fachlichen Fokus sind die zu entwickelnden Artefakte unterschiedlich. Als Endergebnis für jedes Projekt ist eine Implementierung eines funktionalen Demonstrationsprototypen mit Anwendungslogik für die wichtigsten Anwendungsfälle gefordert." ([Quelle](https://ilu.th-koeln.de/goto.php?target=wiki_176750_Entwicklungsprojekt_Medieninformatik))
