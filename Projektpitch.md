@@ -8,7 +8,7 @@
 
 ### Lösung
 
-* Entwicklung einer benutzerfreundlichen AR-Browseranwendung für Gruppen, um Medieninhalte synchron und einfach gemeinsam zu genießen
+* Entwicklung einer AR-Browseranwendung für Gruppen, um Medieninhalte synchron und einfach gemeinsam zu genießen
 
 ### Alleinstellungsmerkmal
 
