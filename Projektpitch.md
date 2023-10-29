@@ -22,7 +22,7 @@
 ### Wettbewerbsanalyse
 
 * Konkurrenz besteht aus Apps und AR-Plattformen, die ähnliche Ziele verfolgen, aber oft nicht die nahtlose Gruppensynchronisation bieten, die unsere Anwendung bietet
-* Wettbewerbsvorteil: Einfache, anonyme Synchronisation und Fokus auf Gruppeninteraktion setzt und von der Konkurrenz ab
+* Wettbewerbsvorteil: Einfache, anonyme Synchronisation und Fokus auf Gruppeninteraktion setzt uns von der Konkurrenz ab
 
 ### Zukunftsvision
 
