@@ -3,7 +3,7 @@
 * Zielsetzungen und Vorgehen
 * Abwägung von Methoden
 * iterierte Domänenmodelle
-* Zielhierchie & Projektplan
+* Zielhierachie & Projektplan
 * Anforderungen und Risiken
 * Spezifikationen PoC
 * Folien
