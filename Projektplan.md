@@ -21,7 +21,7 @@ Hier findet ihr unseren [detaillierten Projektplan](https://docs.google.com/spre
 1. Kann: Untersuchung der Auswirkungen der Synchronisierungsmethoden auf die Ressourcennutzung und die Antwortzeiten der Anwendung.
 1. Kann: Erstellung einer einfachen Benutzeroberfläche und eines intuitiven Designs, um die Benutzerfreundlichkeit zu verbessern.
 
-### Operative Ziele:
+### Operative Ziele
 1. Muss: Programmierung der Medienwiedergabe-Funktion, die Medieninhalte in Echtzeit synchronisiert.
 1. Muss: Identifizierung von Kriterien zur Auswahl der besten Synchronisierungsmethode, wie Echtzeitfähigkeit und Skalierbarkeit.
 1. Muss: Implementierung von Testszenarien für jede Clientsynchronisationsvariante, um die Leistung, Stabilität und Synchronisationsgenauigkeit zu überprüfen.
