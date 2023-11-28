@@ -1,6 +1,6 @@
 # Projektplan
 
-Hier findet ihr unseren [detaillierten Projektplan](https://docs.google.com/spreadsheets/d/1ooSQ6SyFaZ68V1Tptz8r8sCS7j4xaQ5OzdlGTVarUSI/edit#gid=0)
+Hier findet ihr unseren [detaillierten Projektplan](https://little-cashew-cf8.notion.site/9fcc80540bbe4716ad7e39ac3260abf4?v=fe3e5852b92442b6a921d9c6c002b756&pvs=4)
 
 # Zielhierarchie
 
